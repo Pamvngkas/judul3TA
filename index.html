@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MATE - Kendaraan Listrik & Energi Terbarukan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        .float-animation {
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #10b981 0%, #3b82f6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-white">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-slate-950/80 backdrop-blur-lg z-50 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="text-3xl font-bold gradient-text">MATE</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="hover:text-green-400 transition">Beranda</a>
+                    <a href="#produk" class="hover:text-green-400 transition">Produk</a>
+                    <a href="#teknologi" class="hover:text-green-400 transition">Teknologi</a>
+                    <a href="#tentang" class="hover:text-green-400 transition">Tentang</a>
+                </div>
+                <button class="bg-gradient-to-r from-green-500 to-blue-500 px-6 py-2 rounded-full hover:shadow-lg hover:shadow-green-500/50 transition">
+                    Hubungi Kami
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
+        <div class="absolute inset-0 bg-gradient-to-br from-green-500/10 via-blue-500/10 to-purple-500/10"></div>
+        <div class="absolute inset-0">
+            <div class="absolute top-20 left-20 w-72 h-72 bg-green-500/20 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-20 right-20 w-96 h-96 bg-blue-500/20 rounded-full blur-3xl"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center relative z-10">
+            <div class="fade-in-up">
+                <h1 class="text-6xl md:text-7xl font-bold mb-6">
+                    Masa Depan
+                    <span class="gradient-text block">Mobilitas Berkelanjutan</span>
+                </h1>
+                <p class="text-xl text-slate-300 mb-8">
+                    Menghadirkan solusi kendaraan listrik dan energi terbarukan untuk Indonesia yang lebih hijau dan berkelanjutan.
+                </p>
+                <div class="flex gap-4">
+                    <button class="bg-gradient-to-r from-green-500 to-blue-500 px-8 py-4 rounded-full text-lg font-semibold hover:shadow-2xl hover:shadow-green-500/50 transition transform hover:scale-105">
+                        Jelajahi Produk
+                    </button>
+                    <button class="border-2 border-green-500 px-8 py-4 rounded-full text-lg font-semibold hover:bg-green-500/10 transition">
+                        Pelajari Lebih Lanjut
+                    </button>
+                </div>
+            </div>
+            
+            <div class="float-animation">
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gradient-to-r from-green-500 to-blue-500 rounded-3xl blur-2xl opacity-50"></div>
+                    <div class="relative bg-slate-800/50 backdrop-blur-xl p-8 rounded-3xl border border-slate-700">
+                        <svg viewBox="0 0 400 300" class="w-full">
+                            <!-- Car Body -->
+                            <rect x="50" y="150" width="300" height="100" rx="20" fill="url(#carGradient)" />
+                            <!-- Windows -->
+                            <path d="M 120 150 L 150 120 L 250 120 L 280 150 Z" fill="#1e293b" opacity="0.8"/>
+                            <!-- Wheels -->
+                            <circle cx="120" cy="250" r="30" fill="#10b981" />
+                            <circle cx="120" cy="250" r="15" fill="#1e293b" />
+                            <circle cx="280" cy="250" r="30" fill="#10b981" />
+                            <circle cx="280" cy="250" r="15" fill="#1e293b" />
+                            <!-- Lightning Bolt -->
+                            <path d="M 200 170 L 190 190 L 205 190 L 195 210 L 215 185 L 200 185 Z" fill="#fbbf24"/>
+                            <defs>
+                                <linearGradient id="carGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="produk" class="py-20 bg-slate-900/50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-bold mb-4 gradient-text">Produk Kami</h2>
+                <p class="text-xl text-slate-300">Inovasi terdepan untuk mobilitas masa depan</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-slate-800/50 backdrop-blur-xl p-8 rounded-2xl border border-slate-700 hover:border-green-500 transition transform hover:scale-105">
+                    <div class="w-16 h-16 bg-gradient-to-r from-green-500 to-blue-500 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8" fill="white" viewBox="0 0 24 24">
+                            <path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Kendaraan Listrik</h3>
+                    <p class="text-slate-300">Mobil dan motor listrik dengan teknologi baterai terdepan dan jangkauan maksimal.</p>
+                </div>
+                
+                <div class="bg-slate-800/50 backdrop-blur-xl p-8 rounded-2xl border border-slate-700 hover:border-blue-500 transition transform hover:scale-105">
+                    <div class="w-16 h-16 bg-gradient-to-r from-blue-500 to-purple-500 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8" fill="white" viewBox="0 0 24 24">
+                            <path d="M15.67 4H14V2h-4v2H8.33C7.6 4 7 4.6 7 5.33v15.33C7 21.4 7.6 22 8.33 22h7.33c.74 0 1.34-.6 1.34-1.33V5.33C17 4.6 16.4 4 15.67 4zM13 18h-2v-2h2v2zm0-4h-2V9h2v5z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Stasiun Pengisian</h3>
+                    <p class="text-slate-300">Jaringan stasiun pengisian cepat yang tersebar di seluruh Indonesia.</p>
+                </div>
+                
+                <div class="bg-slate-800/50 backdrop-blur-xl p-8 rounded-2xl border border-slate-700 hover:border-purple-500 transition transform hover:scale-105">
+                    <div class="w-16 h-16 bg-gradient-to-r from-purple-500 to-pink-500 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8" fill="white" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7v10c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-10-5zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Energi Terbarukan</h3>
+                    <p class="text-slate-300">Solusi panel surya dan penyimpanan energi untuk rumah dan bisnis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section id="teknologi" class="py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-5xl font-bold mb-6 gradient-text">Teknologi Terdepan</h2>
+                    <p class="text-xl text-slate-300 mb-8">
+                        MATE menggunakan teknologi terkini untuk menghadirkan solusi mobilitas yang efisien, ramah lingkungan, dan terjangkau.
+                    </p>
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-green-500/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <span class="text-2xl">⚡</span>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Baterai Berkapasitas Tinggi</h3>
+                                <p class="text-slate-300">Jangkauan hingga 500km dengan sekali pengisian penuh.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-blue-500/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <span class="text-2xl">🌱</span>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Zero Emission</h3>
+                                <p class="text-slate-300">Tidak menghasilkan emisi karbon untuk udara yang lebih bersih.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-purple-500/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <span class="text-2xl">🔋</span>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Pengisian Cepat</h3>
+                                <p class="text-slate-300">Terisi 80% hanya dalam 30 menit dengan teknologi fast charging.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gradient-to-r from-green-500 to-blue-500 rounded-3xl blur-3xl opacity-30"></div>
+                    <div class="relative bg-slate-800/50 backdrop-blur-xl p-12 rounded-3xl border border-slate-700">
+                        <div class="grid grid-cols-2 gap-8 text-center">
+                            <div>
+                                <div class="text-5xl font-bold gradient-text mb-2">500km</div>
+                                <div class="text-slate-300">Jangkauan</div>
+                            </div>
+                            <div>
+                                <div class="text-5xl font-bold gradient-text mb-2">30min</div>
+                                <div class="text-slate-300">Pengisian</div>
+                            </div>
+                            <div>
+                                <div class="text-5xl font-bold gradient-text mb-2">0%</div>
+                                <div class="text-slate-300">Emisi</div>
+                            </div>
+                            <div>
+                                <div class="text-5xl font-bold gradient-text mb-2">100%</div>
+                                <div class="text-slate-300">Listrik</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-green-500 to-blue-500">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-5xl font-bold mb-6">Siap Beralih ke Masa Depan?</h2>
+            <p class="text-xl mb-8 opacity-90">
+                Bergabunglah dengan ribuan pengguna yang telah beralih ke mobilitas berkelanjutan bersama MATE.
+            </p>
+            <button class="bg-white text-slate-900 px-10 py-4 rounded-full text-lg font-bold hover:shadow-2xl transition transform hover:scale-105">
+                Mulai Sekarang
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="tentang" class="bg-slate-900 py-12">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="text-3xl font-bold gradient-text mb-4">MATE</div>
+                    <p class="text-slate-400">Membawa Indonesia menuju masa depan yang lebih hijau dan berkelanjutan.</p>
+                </div>
+                <div>
+                    <h3 class="font-bold mb-4">Produk</h3>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="#" class="hover:text-green-400 transition">Mobil Listrik</a></li>
+                        <li><a href="#" class="hover:text-green-400 transition">Motor Listrik</a></li>
+                        <li><a href="#" class="hover:text-green-400 transition">Stasiun Pengisian</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold mb-4">Perusahaan</h3>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="#" class="hover:text-green-400 transition">Tentang Kami</a></li>
+                        <li><a href="#" class="hover:text-green-400 transition">Karir</a></li>
+                        <li><a href="#" class="hover:text-green-400 transition">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold mb-4">Kontak</h3>
+                    <ul class="space-y-2 text-slate-400">
+                        <li>Email: info@mate.co.id</li>
+                        <li>Telp: +62 21 1234 5678</li>
+                        <li>Jakarta, Indonesia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 pt-8 text-center text-slate-400">
+                <p>&copy; 2025 MATE. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
